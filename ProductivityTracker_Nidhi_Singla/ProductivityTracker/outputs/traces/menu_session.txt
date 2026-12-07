@@ -1,0 +1,111 @@
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option: 
+============================================================
+ ADD TASK
+============================================================
+Title:   ! This field is required.
+Title: Description: Category [Study/Work/Personal/Health/Project]:   ! Choose one of: Study, Work, Personal, Health, Project
+Category [Study/Work/Personal/Health/Project]: Priority [High/Medium/Low] (Enter=Medium): Due date YYYY-MM-DD: Estimated minutes:   Added task #65: Revise Pandas groupby
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option: 
+============================================================
+ MARK COMPLETE
+============================================================
+Task id: Actual minutes spent:   ! TaskNotFoundError: No task with id 999.
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option: 
+============================================================
+ MARK COMPLETE
+============================================================
+Task id: Actual minutes spent:   Task #65 completed on 2026-12-07.
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option: 
+============================================================
+ SEARCH / FILTER
+============================================================
+Keyword (Enter to skip): Category (Enter to skip) [Study/Work/Personal/Health/Project]: Priority (Enter to skip) [High/Medium/Low]: Status (Enter to skip) [Pending/In Progress/Completed]:  ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 65  Revise Pandas groupby              Study     High   Completed   2026-12-12
+  1 task(s) found.
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option:   ! Please enter a number from the menu.
+
+============================================================
+ PERSONAL PRODUCTIVITY TRACKER
+============================================================
+  1. Add task
+  2. Update task
+  3. Mark task complete
+  4. Delete task
+  5. Search / filter tasks
+  6. Show all tasks
+  7. Today's priority to-do list
+  8. Productivity report + charts
+  9. Export tasks to CSV
+  0. Exit
+Choose an option: Goodbye!

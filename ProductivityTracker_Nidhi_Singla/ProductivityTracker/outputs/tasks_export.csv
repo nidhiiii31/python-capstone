@@ -1,0 +1,65 @@
+id,title,description,category,priority,status,created_date,due_date,completed_date,estimated_minutes,actual_minutes
+1,Renew library card,Personal task: renew library card.,Personal,High,Completed,2026-10-05,2026-10-10,2026-10-20,120,157
+2,Organise shared drive,Work task: organise shared drive.,Work,Low,Pending,2026-10-06,2026-10-18,,30,
+3,Prepare team meeting slides,Work task: prepare team meeting slides.,Work,High,Completed,2026-10-06,2026-10-16,2026-10-10,120,111
+4,Make flashcards for SQL,Study task: make flashcards for sql.,Study,Low,Pending,2026-10-08,2026-10-15,,180,
+5,Meal prep for week,Health task: meal prep for week.,Health,High,Completed,2026-10-08,2026-10-15,2026-10-09,180,228
+6,Organise wardrobe,Personal task: organise wardrobe.,Personal,Low,Completed,2026-10-08,2026-10-13,2026-10-09,20,26
+7,Record demo video,Project task: record demo video.,Project,High,Completed,2026-10-09,2026-10-16,2026-10-11,45,32
+8,Solve DSA practice set,Study task: solve dsa practice set.,Study,Low,In Progress,2026-10-10,2026-12-18,,180,41
+9,Write unit tests,Project task: write unit tests.,Project,Low,In Progress,2026-10-11,2026-12-12,,20,7
+10,Read ML chapter 4,Study task: read ml chapter 4.,Study,Medium,Completed,2026-10-12,2026-10-16,2026-10-17,20,31
+11,Write unit tests,Project task: write unit tests.,Project,High,Completed,2026-10-12,2026-10-24,2026-10-21,90,63
+12,Design poster for event,Work task: design poster for event.,Work,High,Pending,2026-10-12,2026-12-10,,45,
+13,30 minute morning walk,Health task: 30 minute morning walk.,Health,Medium,Pending,2026-10-13,2026-10-15,,180,
+14,Pay mobile recharge,Personal task: pay mobile recharge.,Personal,Medium,Completed,2026-10-13,2026-10-21,2026-10-15,45,48
+15,Plan weekend trip,Personal task: plan weekend trip.,Personal,Medium,Completed,2026-10-14,2026-10-17,2026-10-18,90,114
+16,Update project README,Work task: update project readme.,Work,Medium,In Progress,2026-10-15,2026-10-25,,45,15
+17,Backup phone photos,Personal task: backup phone photos.,Personal,Low,Pending,2026-10-16,2026-10-25,,60,
+18,Prepare team meeting slides,Work task: prepare team meeting slides.,Work,Medium,Completed,2026-10-16,2026-10-22,2026-10-20,60,46
+19,Test edge cases,Project task: test edge cases.,Project,Medium,Completed,2026-10-17,2026-10-26,2026-10-25,45,51
+20,Prepare team meeting slides,Work task: prepare team meeting slides.,Work,Medium,Completed,2026-10-18,2026-10-29,2026-10-26,60,78
+21,Clean study desk,Personal task: clean study desk.,Personal,Medium,Completed,2026-10-18,2026-10-22,2026-10-20,90,71
+22,Call family,Personal task: call family.,Personal,Medium,In Progress,2026-10-21,2026-10-30,,60,10
+23,Drink 3 litres water,Health task: drink 3 litres water.,Health,High,Completed,2026-10-22,2026-10-24,2026-11-04,20,31
+24,Fix login bug,Work task: fix login bug.,Work,High,Completed,2026-10-22,2026-10-31,2026-11-05,90,74
+25,Prepare team meeting slides,Work task: prepare team meeting slides.,Work,Low,Completed,2026-10-23,2026-10-29,2026-11-07,90,78
+26,Attempt mock test,Study task: attempt mock test.,Study,Medium,Pending,2026-10-24,2026-12-15,,60,
+27,30 minute morning walk,Health task: 30 minute morning walk.,Health,Low,Completed,2026-10-25,2026-10-28,2026-11-03,60,93
+28,Complete Linux lab record,Study task: complete linux lab record.,Study,Low,Completed,2026-10-25,2026-10-27,2026-10-28,90,108
+29,30 minute morning walk,Health task: 30 minute morning walk.,Health,Medium,Completed,2026-10-26,2026-11-03,2026-11-02,120,183
+30,Organise wardrobe,Personal task: organise wardrobe.,Personal,High,In Progress,2026-10-27,2026-12-13,,20,9
+31,Organise shared drive,Work task: organise shared drive.,Work,Low,Pending,2026-10-27,2026-11-06,,180,
+32,Attempt mock test,Study task: attempt mock test.,Study,Low,Completed,2026-10-27,2026-11-06,2026-11-02,180,155
+33,Review teammate code,Work task: review teammate code.,Work,Low,Completed,2026-10-27,2026-11-07,2026-10-28,60,82
+34,Design poster for event,Work task: design poster for event.,Work,Low,Pending,2026-10-28,2026-12-11,,180,
+35,Prepare final report,Project task: prepare final report.,Project,Medium,Completed,2026-10-29,2026-11-02,2026-10-30,180,128
+36,Clean study desk,Personal task: clean study desk.,Personal,High,Pending,2026-10-31,2026-12-15,,30,
+37,Test edge cases,Project task: test edge cases.,Project,Low,In Progress,2026-11-01,2026-12-16,,90,24
+38,Plan weekend trip,Personal task: plan weekend trip.,Personal,Medium,Pending,2026-11-01,2026-11-04,,120,
+39,Update project README,Work task: update project readme.,Work,Low,Completed,2026-11-03,2026-11-10,2026-11-11,120,175
+40,Record demo video,Project task: record demo video.,Project,Medium,Completed,2026-11-03,2026-11-15,2026-11-11,90,137
+41,Push code to GitHub,Project task: push code to github.,Project,Medium,Completed,2026-11-04,2026-11-07,2026-11-07,30,33
+42,Evening jog,Health task: evening jog.,Health,Medium,Completed,2026-11-04,2026-11-16,2026-11-06,180,227
+43,Watch statistics lecture,Study task: watch statistics lecture.,Study,Medium,Pending,2026-11-06,2026-11-09,,120,
+44,Organise wardrobe,Personal task: organise wardrobe.,Personal,Low,In Progress,2026-11-06,2026-12-16,,120,33
+45,Prepare viva questions,Study task: prepare viva questions.,Study,Low,In Progress,2026-11-06,2026-12-19,,45,18
+46,Test edge cases,Project task: test edge cases.,Project,Medium,Pending,2026-11-07,2026-11-17,,180,
+47,Evening jog,Health task: evening jog.,Health,High,Completed,2026-11-07,2026-11-14,2026-11-12,30,36
+48,Build task CRUD module,Project task: build task crud module.,Project,Low,Pending,2026-11-09,2026-11-21,,20,
+49,Plan weekend trip,Personal task: plan weekend trip.,Personal,Medium,Completed,2026-11-10,2026-11-22,2026-11-11,45,42
+50,Evening jog,Health task: evening jog.,Health,Low,Completed,2026-11-11,2026-11-16,2026-11-11,60,57
+51,Update project README,Work task: update project readme.,Work,Medium,Pending,2026-11-11,2026-11-20,,90,
+52,Prepare viva questions,Study task: prepare viva questions.,Study,High,Pending,2026-11-13,2026-11-23,,20,
+53,Make flashcards for SQL,Study task: make flashcards for sql.,Study,High,Completed,2026-11-15,2026-11-17,2026-11-28,30,22
+54,Create charts script,Project task: create charts script.,Project,Medium,In Progress,2026-11-15,2026-11-17,,45,14
+55,Call family,Personal task: call family.,Personal,Medium,Pending,2026-11-15,2026-11-23,,90,
+56,Prepare final report,Project task: prepare final report.,Project,Medium,Pending,2026-11-16,2026-11-26,,45,
+57,Attempt mock test,Study task: attempt mock test.,Study,High,Completed,2026-11-17,2026-11-29,2026-11-21,60,60
+58,Meal prep for week,Health task: meal prep for week.,Health,Low,Completed,2026-11-18,2026-11-24,2026-11-24,90,138
+59,Create charts script,Project task: create charts script.,Project,Low,Pending,2026-11-18,2026-11-24,,90,
+60,Prepare final report,Project task: prepare final report.,Project,High,Completed,2026-11-19,2026-11-26,2026-11-19,45,67
+61,Complete Linux lab record,Study task: complete linux lab record.,Study,Medium,Completed,2026-11-20,2026-11-24,2026-11-20,45,68
+62,Backup phone photos,Personal task: backup phone photos.,Personal,High,Completed,2026-11-20,2026-11-28,2026-11-24,20,16
+63,Record demo video,Project task: record demo video.,Project,Medium,Completed,2026-11-20,2026-11-29,2026-11-21,120,171
+64,Dentist appointment,Health task: dentist appointment.,Health,High,Completed,2026-11-22,2026-12-04,2026-12-03,30,28

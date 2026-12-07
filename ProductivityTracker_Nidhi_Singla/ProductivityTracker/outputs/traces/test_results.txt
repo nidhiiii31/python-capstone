@@ -1,0 +1,41 @@
+test_category_rates_valid (test_tracker.TestAnalysis.test_category_rates_valid) ... ok
+test_empty_data_raises_friendly_error (test_tracker.TestAnalysis.test_empty_data_raises_friendly_error) ... ok
+test_insights_not_empty (test_tracker.TestAnalysis.test_insights_not_empty) ... ok
+test_metrics_consistent (test_tracker.TestAnalysis.test_metrics_consistent) ... ok
+test_no_completed_tasks_does_not_crash (test_tracker.TestAnalysis.test_no_completed_tasks_does_not_crash) ... ok
+test_weekly_sum_equals_completed (test_tracker.TestAnalysis.test_weekly_sum_equals_completed) ... ok
+test_due_date_equal_to_created_allowed (test_tracker.TestBoundaryInputs.test_due_date_equal_to_created_allowed) ... ok
+test_leap_day (test_tracker.TestBoundaryInputs.test_leap_day) ... ok
+test_minutes_limits (test_tracker.TestBoundaryInputs.test_minutes_limits) ... ok
+test_priority_score_values (test_tracker.TestBoundaryInputs.test_priority_score_values) ... ok
+test_title_length_limits (test_tracker.TestBoundaryInputs.test_title_length_limits) ... ok
+test_whitespace_trimmed (test_tracker.TestBoundaryInputs.test_whitespace_trimmed) ... ok
+test_bad_values_raise_validation_error (test_tracker.TestInvalidInputs.test_bad_values_raise_validation_error) ... ok
+test_cannot_update_id_or_unknown_field (test_tracker.TestInvalidInputs.test_cannot_update_id_or_unknown_field) ... ok
+test_empty_update (test_tracker.TestInvalidInputs.test_empty_update) ... ok
+test_failed_update_leaves_task_unchanged (test_tracker.TestInvalidInputs.test_failed_update_leaves_task_unchanged) ... ok
+test_future_completion_date_rejected (test_tracker.TestInvalidInputs.test_future_completion_date_rejected) ... ok
+test_invalid_search_filter (test_tracker.TestInvalidInputs.test_invalid_search_filter) ... ok
+test_missing_required_fields (test_tracker.TestInvalidInputs.test_missing_required_fields) ... ok
+test_non_numeric_id (test_tracker.TestInvalidInputs.test_non_numeric_id) ... ok
+test_unknown_id (test_tracker.TestInvalidInputs.test_unknown_id) ... ok
+test_all_errors_share_base_class (test_tracker.TestStorageErrors.test_all_errors_share_base_class) ... ok
+test_corrupt_json_raises_and_backs_up (test_tracker.TestStorageErrors.test_corrupt_json_raises_and_backs_up) ... ok
+test_empty_file_ok (test_tracker.TestStorageErrors.test_empty_file_ok) ... ok
+test_missing_file_gives_empty_list (test_tracker.TestStorageErrors.test_missing_file_gives_empty_list) ... ok
+test_unwritable_location (test_tracker.TestStorageErrors.test_unwritable_location) ... ok
+test_wrong_json_shape (test_tracker.TestStorageErrors.test_wrong_json_shape) ... ok
+test_add_assigns_id_defaults_and_persists (test_tracker.TestValidInputs.test_add_assigns_id_defaults_and_persists) ... ok
+test_case_insensitive_category_priority (test_tracker.TestValidInputs.test_case_insensitive_category_priority) ... ok
+test_csv_export (test_tracker.TestValidInputs.test_csv_export) ... ok
+test_delete_and_ids_not_reused_within_session (test_tracker.TestValidInputs.test_delete_and_ids_not_reused_within_session) ... ok
+test_persistence_across_sessions (test_tracker.TestValidInputs.test_persistence_across_sessions) ... ok
+test_priority_rule_overdue_high_ranks_first (test_tracker.TestValidInputs.test_priority_rule_overdue_high_ranks_first) ... ok
+test_reopen_clears_completion_data (test_tracker.TestValidInputs.test_reopen_clears_completion_data) ... ok
+test_search_filters (test_tracker.TestValidInputs.test_search_filters) ... ok
+test_update_and_complete (test_tracker.TestValidInputs.test_update_and_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.096s
+
+OK

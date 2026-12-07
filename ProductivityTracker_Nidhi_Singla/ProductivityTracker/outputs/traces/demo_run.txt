@@ -1,0 +1,133 @@
+
+============================================================
+ DEMO 1: ADD a valid task
+============================================================
+ ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 65  Submit Python capstone             Project   High   Pending     2026-12-09
+
+============================================================
+ DEMO 2: UPDATE status -> In Progress
+============================================================
+ ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 65  Submit Python capstone             Project   High   In Progress 2026-12-09
+
+============================================================
+ DEMO 3: COMPLETE with actual minutes
+============================================================
+ ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 65  Submit Python capstone             Project   High   Completed   2026-12-09 
+  completed_date=2026-12-07  actual=105
+
+============================================================
+ DEMO 4: SEARCH keyword='report', category=Project
+============================================================
+ ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 35  Prepare final report               Project   Medium Completed   2026-11-02
+ 56  Prepare final report               Project   Medium Pending     2026-11-26 !
+ 60  Prepare final report               Project   High   Completed   2026-11-26
+
+============================================================
+ DEMO 5: PRIORITY TO-DO (top 5)
+============================================================
+ ID  Title                              Category  Prio   Status      Due       
+-------------------------------------------------------------------------------
+ 52  Prepare viva questions             Study     High   Pending     2026-11-23 !
+ 13  30 minute morning walk             Health    Medium Pending     2026-10-15 !
+ 16  Update project README              Work      Medium In Progress 2026-10-25 !
+ 22  Call family                        Personal  Medium In Progress 2026-10-30 !
+ 38  Plan weekend trip                  Personal  Medium Pending     2026-11-04 !
+
+============================================================
+ DEMO 6: DELETE the demo task
+============================================================
+  Deleted: Submit Python capstone
+
+============================================================
+ DEMO 7: ERROR HANDLING (each line is a caught exception)
+============================================================
+  [empty title]   ! ValidationError: title must be 3-100 characters long.
+  [bad category]   ! ValidationError: category 'Hobby' is invalid. Choose from: Study, Work, Personal, Health, Project.
+  [bad date]   ! ValidationError: due_date '31-12-2026' is not a valid date (use YYYY-MM-DD).
+  [due before created]   ! ValidationError: due_date cannot be earlier than the created date.
+  [minutes = 0]   ! ValidationError: estimated_minutes must be between 1 and 1440 minutes.
+  [minutes = abc]   ! ValidationError: estimated_minutes must be a whole number of minutes.
+  [missing fields]   ! ValidationError: Missing required field(s): category, priority, due_date, estimated_minutes
+  [update unknown id]   ! TaskNotFoundError: No task with id 9999.
+  [delete id='x']   ! ValidationError: Task id must be a whole number.
+  [update locked field]   ! ValidationError: Field 'id' cannot be updated.
+
+============================================================
+ DEMO 8: CORRUPT FILE RECOVERY
+============================================================
+  [corrupt json]   ! StorageError: '/tmp/tmpt27d8171/broken.json' is not valid JSON. A backup was saved as '/tmp/tmpt27d8171/broken.json.corrupt'.
+
+============================================================
+ DEMO 9: ANALYSIS
+============================================================
+
+============================================================
+ ANALYSIS & CHARTS
+============================================================
+============================================================
+ PRODUCTIVITY SUMMARY
+============================================================
+  Total tasks                 64
+  Completed                   37
+  In progress                 9
+  Pending                     18
+  Completion rate (%)         57.8
+  On-time rate (%)            73.0
+  Overdue open tasks          17
+  Avg days to complete        5.4
+  Focus hours logged          54.4
+  Estimate accuracy (%)       87.9
+  Productivity score (/100)   65.5
+
+BY CATEGORY
+          total  completed  overdue  avg_days  completion_rate_pct
+category                                                          
+Health       10          9        1       6.0                 90.0
+Work         13          7        4       7.7                 53.8
+Project      15          8        5       4.0                 53.3
+Personal     14          7        4       4.1                 50.0
+Study        12          6        3       5.2                 50.0
+
+BY PRIORITY
+          total  completed  on_time  completion_rate_pct
+priority                                                
+High         17         13        9                 76.5
+Medium       26         15       13                 57.7
+Low          21          9        5                 42.9
+
+COMPLETED PER WEEK
+            completed  moving_avg_3w
+2026-10-05          4           4.00
+2026-10-12          3           3.50
+2026-10-19          5           4.00
+2026-10-26          4           4.00
+2026-11-02          8           5.67
+2026-11-09          5           5.67
+2026-11-16          4           5.67
+2026-11-23          3           4.00
+2026-11-30          1           2.67
+
+INSIGHTS
+  1. Overall completion rate is 57.8% (37 of 64 tasks), with 73.0% of finished tasks delivered on or before the due date.
+  2. 'Health' is the strongest category (90.0% completed); 'Study' is the weakest (50.0%).
+  3. High-priority tasks are completed at 76.5% versus 42.9% for Low priority, showing that priorities are being respected.
+  4. Most work is finished on Wednesday (8 tasks); Monday is the quietest day (3).
+  5. Peak week started 2026-11-02 with 8 completed tasks; the latest week finished 1.
+  6. Time estimates are 87.9% of actual effort, so work is generally under-estimated (tasks take longer than planned).
+  7. 17 open task(s) are overdue and should be rescheduled or finished first.
+
+Charts saved:
+   outputs/charts/1_weekly_completion_trend.png
+   outputs/charts/2_category_completion.png
+   outputs/charts/3_priority_breakdown.png
+   outputs/charts/4_weekday_pattern.png
+   outputs/charts/5_estimate_vs_actual.png
+   outputs/charts/6_status_share.png
